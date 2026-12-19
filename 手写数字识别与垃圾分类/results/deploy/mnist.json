@@ -1,0 +1,80 @@
+{
+  "revision": "001_002",
+  "task": "mnist",
+  "labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "aggregation": "probabilities",
+  "views": 1,
+  "members": [
+    {
+      "file": "mnist_s2026.pt",
+      "arch": "mnist_resnet18",
+      "weight": 0.08333333333333333,
+      "views": 1
+    },
+    {
+      "file": "mnist_s3407.pt",
+      "arch": "mnist_resnet18",
+      "weight": 0.08333333333333333,
+      "views": 1
+    },
+    {
+      "file": "mnist_s42.pt",
+      "arch": "mnist_resnet18",
+      "weight": 0.08333333333333333,
+      "views": 1
+    },
+    {
+      "file": "digit_resnet34.pt",
+      "arch": "digit_resnet34",
+      "weight": 0.08333333333333333,
+      "views": 1
+    },
+    {
+      "file": "digit_vgg.pt",
+      "arch": "digit_vgg",
+      "weight": 0.08333333333333333,
+      "views": 1
+    },
+    {
+      "file": "digit_vgg_slant.pt",
+      "arch": "digit_vgg_slant",
+      "weight": 0.08333333333333333,
+      "views": 1
+    },
+    {
+      "file": "m5_a.pt",
+      "arch": "kernel_m5",
+      "weight": 0.125,
+      "views": 9
+    },
+    {
+      "file": "m5_b.pt",
+      "arch": "kernel_m5",
+      "weight": 0.125,
+      "views": 9
+    },
+    {
+      "file": "m7_a.pt",
+      "arch": "kernel_m7",
+      "weight": 0.125,
+      "views": 9
+    },
+    {
+      "file": "m7_b.pt",
+      "arch": "kernel_m7",
+      "weight": 0.125,
+      "views": 9
+    }
+  ]
+}

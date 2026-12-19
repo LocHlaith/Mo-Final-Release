@@ -1,0 +1,42 @@
+{
+  "task": "garbage",
+  "revision": "000_001",
+  "labels": [
+    "Plastic Bottle",
+    "Hats",
+    "Newspaper",
+    "Cans",
+    "Glassware",
+    "Glass Bottle",
+    "Cardboard",
+    "Basketball",
+    "Paper",
+    "Metalware",
+    "Disposable Chopsticks",
+    "Lighter",
+    "Broom",
+    "Old Mirror",
+    "Toothbrush",
+    "Dirty Cloth",
+    "Seashell",
+    "Ceramic Bowl",
+    "Paint bucket",
+    "Battery",
+    "Fluorescent lamp",
+    "Tablet capsules",
+    "Orange Peel",
+    "Vegetable Leaf",
+    "Eggshell",
+    "Banana Peel"
+  ],
+  "members": [
+    {
+      "file": "garbage_large_s2026.pt",
+      "arch": "convnextv2_large",
+      "size": 384,
+      "weight": 1.0,
+      "flip": true,
+      "sha256": "cad38bab73dedeefc43b267ab90d3ae5f4114d7ad4c0d72fc1fc78e86b75e6f7"
+    }
+  ]
+}
